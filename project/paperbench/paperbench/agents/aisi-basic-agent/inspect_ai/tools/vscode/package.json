@@ -484,7 +484,7 @@
     "style-loader": "^4.0.0",
     "ts-loader": "^9.5.1",
     "typescript": "^5.3.3",
-    "webpack": "^5.91.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
@@ -493,7 +493,7 @@
     "@vscode/webview-ui-toolkit": "^1.4.0",
     "async-lock": "^1.4.1",
     "date-fns": "^4.1.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "semver": "^7.6.0",
     "yaml": "^2.6.0"
   }
